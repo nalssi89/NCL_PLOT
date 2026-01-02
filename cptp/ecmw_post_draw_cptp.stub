@@ -1,0 +1,7 @@
+C NCLFORTSTART
+      SUBROUTINE ARPS_BE1(nx,ny,nz,
+     +              pres,hgt,tk,wmr,pclmethod,cptp,cape)
+      INTEGER nx,ny,nz,pclmethod
+      REAL pres(nx,ny,nz),hgt(nx,ny,nz),tk(nx,ny,nz),wmr(nx,ny,nz)
+      REAL cptp(nx,ny),cape(nx,ny)
+C NCLEND

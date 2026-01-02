@@ -1,0 +1,22 @@
+C NCLFORTSTART
+ subroutine garethtrough(u,v,dim1,dim2,ll_lat,ll_lon,ur_lat,ur_lon,globflag,smoothpas,vortmin,ucutoff,ucutoff2,advcu,aej,advcuw,aejw,vor,shvor,cuvor)
+ integer dim1,dim2
+ integer m,n,s,t,dnopts,nopts,d,f
+ real maga,dira,anglea,dotproa,ura,vra
+ real magb,dirb,angleb,dotprob,urb,vrb
+ real magc,dirc,anglec,dotproc,urc,vrc
+ real magd,dird,angled,dotprod,urd,vrd ,x1	
+ real refdir,you,vee, globetest,uncalc,amiss
+ integer ik, sdate, edate, ntimes, level,g,h,iret,interval
+ integer imain, igem1, igem2, icoord, iret1, coord, globflag
+ real deltax,deltay,radius,pi,vortmin,ucutoff,ucutoff2
+ real u(dim1,dim2),v(dim1,dim2),vor(dim1,dim2),p(dim1,dim2)
+ real shvor(dim1,dim2),cuvor(dim1,dim2),advcu(dim1,dim2),aej(dim1,dim2)
+ real fulladv(dim1,dim2),ddxvor(dim1,dim2),ddyvor(dim1,dim2)
+ real aejcond(dim1,dim2),magwnd(dim1,dim2)
+ real ddxcu(dim1,dim2),ddycu(dim1,dim2),ddxadv(dim1,dim2)
+ real ddyadv(dim1,dim2),mask(dim1,dim2)
+ real advcuw(dim1,dim2),aejw(dim1,dim2)
+ real ll_lat,ll_lon,ur_lat,ur_lon,nglat_int,nglon_int
+ integer smoothpas
+C NCLEND
